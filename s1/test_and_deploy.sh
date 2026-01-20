@@ -32,7 +32,7 @@ else
 fi
 
 echo "Uruchamianie Testów..."
-docker-compose up --build http-server-test
+docker-compose up --build --exit-code-from http-server-test http-server-test
 
 if [ $? -eq 0 ]; then
     echo "Testy zostały wykonane pomyślnie!"

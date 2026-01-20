@@ -26,9 +26,9 @@ describe("HTTP Server", () => {
       expect(data).toEqual({ message: "OK" });
     });
 
-    // test("should fail", () => {
-    //   expect(1).toBe(2);
-    // });
+    test("should fail", () => {
+      expect(1).toBe(2);
+    });
   });
 
   describe("GET /api/users/:id", () => {
