@@ -59,6 +59,6 @@ if [ $? -eq 0 ]; then
     echo "  docker-compose logs -f http-server  # Zobacz logi"
     echo "  docker-compose down                 # Zatrzymaj"
 else
-    echo "❌ Serwer nie został uruchomiony!"
+    echo "Serwer nie został uruchomiony!"
     exit 1
 fi
